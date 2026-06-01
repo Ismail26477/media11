@@ -72,7 +72,6 @@ const rawProjects: Omit<Project, "img" | "span">[] = [
   { title: "FinoLex Pipes", category: "Corporate", desc: "Product documentation showcasing premium piping solutions and manufacturing excellence." },
   
   // Music
-  { title: "Music Album", category: "Music", desc: "Music production and album documentation capturing creative collaboration and artistry." },
   { title: "Swopna", category: "Music", desc: "Musical journey and sound production capturing artistic expression and creativity." },
   
   // Short Films
